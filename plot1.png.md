@@ -1,1 +1,0 @@
-![plot1.png](C:\Users\Hogar\Documents\Programación en R\Ejercicios R\Plots\plot1.png)
